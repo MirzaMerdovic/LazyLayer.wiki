@@ -11,3 +11,10 @@ When Lazy Layer executes a method the return can have these statuses:
 
 [Here](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Http/ResponseConversionProvider.cs) you can see the details fo conversion from [ServiceResponse](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Core/Responses/ServiceResponse.cs) to IHttpActionResult.
 
+Below you can find conversion results for each [ResponseStatus](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Core/Responses/ResponseStatus.cs):
+* Success => 200
+* Found => 200 with returned result(s)
+* NotFound => 404
+* Failure => 500 with error message and correlation ID that can be used for troubleshooting.
+* Unknown => 500, internal server error.
+
