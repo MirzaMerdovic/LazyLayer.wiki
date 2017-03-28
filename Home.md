@@ -1,4 +1,4 @@
-What is LazyLayer?
+**What is LazyLayer?**
 
 LazyLayer is an idea of generic and reusable Request/Response pattern implementation.
 
@@ -7,7 +7,7 @@ Philosophy behind it is that consumer of the layer should provide only 2 things:
 1. Method that does a conversion of LazyLayer responses into some other specific response like IHttpActionResult of WebAPI.
 2. Method that needs to be invoked, e.g.GetUser.
 
-What LazyLayer offers:
+**What LazyLayer offers:**
 
 1. Means to inject your favorite logging provider. (LazyLayer.Serilog is an example of Serilog implementation)
 2. Exception handling - LazyLayer will catch any failure and return an error response with data.
