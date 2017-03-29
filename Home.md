@@ -59,11 +59,11 @@ Below you can find conversion results for each [ResponseStatus](https://github.c
 * Failure => 500 with error message and correlation ID that can be used for troubleshooting.
 * Unknown => 500, internal server error.
 
-## Logging
+# Logging
 
 You can use any logging provider you like, if you don't implement one LazyLayer will still work, but no logging will occur.
 
-# How to implement logging?
+## How to implement logging?
 
 To implement logging you need to have a concrete implementation of [ILogProvider](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Core/Providers/ILogProvider.cs) interface.
 
