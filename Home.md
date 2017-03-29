@@ -61,7 +61,7 @@ Below you can find conversion results for each [ResponseStatus](https://github.c
 
 ## Logging
 
-You can you any logging provider you like, if you don't provide Lazy Layer will still work, but no logging will occur.
+You can use any logging provider you like, if you don't implement one LazyLayer will still work, but no logging will occur.
 
 # How to implement logging?
 
