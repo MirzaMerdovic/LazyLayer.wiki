@@ -3,7 +3,7 @@
 LazyLayer is an idea of generic and reusable wrapper around Web API that will provide easier and faster implementation of
 service and data access layers.
 
-Philosophy behind it is that consumer of the layer should provide only 2 things:
+Philosophy behind it is that consumer of the layer should provide only pure business logic, basically 2 things:
 
 1. Method that does a conversion of LazyLayer responses into some other specific response like IHttpActionResult of WebAPI.
 2. Method that needs to be invoked, e.g.GetUser.
