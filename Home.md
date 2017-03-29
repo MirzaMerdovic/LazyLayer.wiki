@@ -20,10 +20,10 @@ Philosophy behind it is that consumer of the layer should provide only pure busi
 Make your controller inherit [LazyController](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Http/LazyController.cs).
 
 By inheriting [LazyController](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Http/LazyController.cs) you will get under your disposal several overloads of ExecuteAsync method.
-* Task<IHttpActionResult> ExecuteAsync(Func<Task> method)
-* Task<IHttpActionResult> ExecuteAsync<TContent>(TContent content, Func<TContent, Task> method)
-* Task<IHttpActionResult> ExecuteAsync<TResult>(Func<Task<TResult>> method)
-* Task<IHttpActionResult> ExecuteAsync<TContent, TResult>(TContent content, Func<TContent, Task<TResult>> method)
+* `Task<IHttpActionResult> ExecuteAsync(Func<Task> method)`
+* `Task<IHttpActionResult> ExecuteAsync<TContent>(TContent content, Func<TContent, Task> method)`
+* `Task<IHttpActionResult> ExecuteAsync<TResult>(Func<Task<TResult>> method)`
+* `Task<IHttpActionResult> ExecuteAsync<TContent, TResult>(TContent content, Func<TContent, Task<TResult>> method)`
 
 With these overloads you can specify which method from your BLL should be executed.
 
