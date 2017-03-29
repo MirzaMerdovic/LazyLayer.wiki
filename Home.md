@@ -1,6 +1,7 @@
 **What is LazyLayer?**
 
-LazyLayer is an idea of generic and reusable Request/Response pattern implementation.
+LazyLayer is an idea of generic and reusable wrapper around Web API that will provide easier and faster implementation of
+service and data access layers.
 
 Philosophy behind it is that consumer of the layer should provide only 2 things:
 
