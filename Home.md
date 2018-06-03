@@ -14,7 +14,10 @@ What LazyLayer offers:
 
 ## How to start using LazyLayer?
 
-Make your controller inherit [LazyController](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Http/LazyController.cs).
+First install:
+`PM> Install-Package LazyLayer.Http`
+
+After installation is complete you need to make your controller inherit [LazyController](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Http/LazyController.cs).
 
 By inheriting [LazyController](https://github.com/MirzaMerdovic/LazyLayer/blob/master/LazyLayer/LazyLayer.Http/LazyController.cs) you will get under your disposal several overloads of ExecuteAsync method.
 * `Task<IHttpActionResult> ExecuteAsync(Func<Task> method)`
